@@ -1,130 +1,112 @@
-# 𐌍Ꝋ𐌉𐌃𐌋𐌄 — Tech Community Landing Page
+<div align="center">
 
-> A pixel art · neon arcade themed Discord server website built with pure HTML, CSS & JavaScript.
+  <a href="https://satyamkrjha.site">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=720&lines=NOIDLE%20%E2%80%94%20Pixel%20Art%20%26%20Neon%20Arcade%20Community%20Site.;Pure%20HTML5%2C%20CSS3%20%26%20Vanilla%20JavaScript.;Built%20by%20Satyam%20Kumar%20Jha." alt="Typing SVG" />
+  </a>
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.gg/s2fnGZxgNV)
-[![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+  <br />
+
+  <a href="https://satyamkrjha.site">
+    <img src="https://img.shields.io/badge/PORTFOLIO-SATYAMKRJHA.SITE-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://senostudio.in">
+    <img src="https://img.shields.io/badge/SENO_STUDIO-SENOSTUDIO.IN-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SENO Studio" />
+  </a>
+  <a href="https://noidle.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-VISIT_SITE-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Tech Badge" />
+
+</div>
 
 ---
 
-## 📸 Preview
+<h2 align="center">✦ What is NOIDLE Tech Community?</h2>
+
+```text
+███╗   ██╗ ██████╗ ██╗██████╗ ██╗     ███████╗
+████╗  ██║██╔═══██╗██║██╔══██╗██║     ██╔════╝
+██╔██╗ ██║██║   ██║██║██║  ██║██║     █████╗  
+██║╚██╗██║██║   ██║██║██║  ██║██║     ██╔══╝  
+██║ ╚████║╚██████╔╝██║██████╔╝███████╗███████╗
+╚═╝  ╚═══╝ ╚═════╝ ╚═╝╚═════╝ ╚══════╝╚══════╝
+```
+
+> **NOIDLE** is a pixel-art & neon-arcade themed Discord tech community landing page crafted with **HTML, CSS, and JavaScript**, featuring custom pixel artwork and playful interactive transitions.
+
+### 📸 Preview
 
 ![NOIDLE Landing Page](pfp.gif)
 
 ---
 
+## 🎯 Core Highlights
+
+| 🕹️ Neon Arcade Aesthetic | 💬 Community Hub | ⚡ Fast & Responsive |
+| :---: | :---: | :---: |
+| Custom pixel room artwork (`pfp.gif`) paired with bold neon-arcade typography and colors. | Built as the public web home and invite gateway for the NOIDLE Discord community. | Zero frameworks — instant load times deployed on Vercel. |
+
+---
+
+## 🛠️ Features
+
+- **Custom Pixel & Arcade Styling:** Distinct retro visual identity in `style.css`
+- **Interactive UI Animations:** Smooth client-side transitions powered by `script.js`
+- **Live Hosting:** Deployed on Vercel at `noidle.vercel.app`
+
+---
+
+## ⚡ Tech Stack
+
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript
+- **Deployment:** Vercel
+
+---
+
 ## 🗂️ Project Structure
 
-```
-noidle-site/
-├── index.html      # Main HTML structure & page layout
-├── style.css       # All styling — pixel art / neon arcade aesthetic
-├── script.js       # All interactivity & animations
-├── pfp.gif         # Server profile picture (pixel room GIF)
-└── README.md       # You're reading it
+```text
+Noidle/
+├── index.html              # Community landing page
+├── style.css               # Pixel-art & neon arcade theme
+├── script.js               # Interactive animations
+└── pfp.gif                 # Animated pixel room visual
 ```
 
 ---
 
-## ✨ Features
-
-- **Pixel art aesthetic** — Press Start 2P font, scanline overlay, pixel-border buttons
-- **Glitch animation** on the server name title
-- **Typewriter effect** cycling through server highlights
-- **Animated monitor card** with a live rotating fake chat feed
-- **Floating pixel dust** canvas particle system
-- **Neon cursor trail** following mouse movement
-- **Count-up stats** — member and online counts animate on scroll
-- **Scroll reveal** — sections animate in as you scroll down
-- **Copy invite button** — one-click copy of the Discord invite link
-- **Mobile responsive** with hamburger menu
-- **Scanline CRT overlay** for the retro feel
-
----
-
-## 🚀 Getting Started
-
-No build tools. No dependencies. Just open and go.
+## 🚀 Quick Start
 
 ```bash
-# 1. Clone or download the repo
-git clone https://github.com/your-username/noidle-site.git
-
-# 2. Open in your browser
+git clone https://github.com/sa50tyam11/Noidle.git
+cd Noidle
 open index.html
 ```
 
-Or drag `index.html` into any browser window.
+---
+
+## 👨‍💻 Made By
+
+<div align="center">
+
+### **Satyam Kumar Jha**
+*Full-Stack Developer & Founder of SENO Studio*
+
+<a href="https://satyamkrjha.site">
+  <img src="https://img.shields.io/badge/Visit_Portfolio-satyamkrjha.site-6C63FF?style=for-the-badge&logo=safari&logoColor=white" alt="Satyam Kumar Jha Portfolio" />
+</a>
+<a href="https://senostudio.in">
+  <img src="https://img.shields.io/badge/SENO_Studio-senostudio.in-84CC16?style=for-the-badge&logo=sparkles&logoColor=black" alt="SENO Studio" />
+</a>
+<a href="https://github.com/sa50tyam11">
+  <img src="https://img.shields.io/badge/GitHub-sa50tyam11-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 ---
 
-## 🌐 Deployment
+<sub>Crafted with intention by <a href="https://satyamkrjha.site"><b>Satyam Kumar Jha</b></a> · <a href="https://senostudio.in"><b>SENO Studio</b></a></sub>
 
-Since this is a static site, you can host it anywhere for free:
-
-### Vercel
-```bash
-npm i -g vercel
-vercel
-```
-
-### Netlify
-Drag and drop the project folder at [app.netlify.com/drop](https://app.netlify.com/drop)
-
-### GitHub Pages
-1. Push the repo to GitHub
-2. Go to **Settings → Pages**
-3. Set source to `main` branch → `/ (root)`
-4. Your site goes live at `https://your-username.github.io/noidle-site`
-
----
-
----
-
-## 🎨 Tech Stack
-
-| Tech | Usage |
-|---|---|
-| HTML5 | Page structure & semantic markup |
-| CSS3 | Styling, animations, CSS variables, grid & flexbox |
-| Vanilla JS | Canvas particles, typewriter, chat feed, scroll reveal, cursor trail |
-| Google Fonts | Press Start 2P · Share Tech Mono · VT323 |
-
-Zero frameworks. Zero npm. Zero build step.
-
----
-
-## 📁 Key Files Explained
-
-### `index.html`
-Full page layout split into 6 sections: `nav → hero → about → features → channels → join CTA → footer`. The Discord invite link (`https://discord.gg/s2fnGZxgNV`) is wired into every CTA button.
-
-### `style.css`
-Organized top-to-bottom matching the HTML structure. All theme colors live in the `:root` block at the very top — that's your single source of truth for the entire visual design.
-
-### `script.js`
-11 self-contained IIFE modules — each does one thing. If you want to remove a feature, just delete that block. Nothing is tightly coupled.
-
----
-
-## 🤝 Community
-
-**𐌍Ꝋ𐌉𐌃𐌋𐌄** is a Discord community for tech people focused on learning, building, and growing together.
-
-- 💻 DSA / Problem Solving sessions
-- 🌐 Web Dev, AI/ML, Cybersecurity discussions
-- 📅 Weekly LeetCode challenge every Sunday
-- 📚 Resource sharing and progress tracking
-
-👉 **[Join the server → discord.gg/s2fnGZxgNV](https://discord.gg/s2fnGZxgNV)**
-
----
-
-## 👩‍💻 Author
-
-Built by **SATYAM** — Front End Developer
-
----
-
+</div>
